@@ -260,6 +260,7 @@
 
 ## C++ 
 
+- [mrdgmedia/harmony-ng-spotify](https://github.com/mrdgmedia/harmony-ng-spotify) - Independent Spotify controls and now-playing artwork for HarmonyNG Hub and Harmony Touch
 - [zortos293/Lichii](https://github.com/zortos293/Lichii) - VERY experimental Nintendo Switch 2 emulator
 - [thcolin/gamepad-media-center-aggregator](https://github.com/thcolin/gamepad-media-center-aggregator) - 🎮 📺 GMCA - A Gamepad (Switch 1/2, PS Vita, Linux, PS4) Media Center Aggregator (Plex, Jellyfin, Emby or Stremio)
 - [jaymzh/concordance](https://github.com/jaymzh/concordance) - Program Harmony remote controls from Linux, Windows, or Mac!
@@ -542,7 +543,7 @@
 - [akurdunkar/gspt](https://github.com/akurdunkar/gspt) - Spotify for the terminal written in Go
 - [0xERR0R/blocky](https://github.com/0xERR0R/blocky) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
 - [jesseduffield/lazydocker](https://github.com/jesseduffield/lazydocker) - The lazier way to manage everything docker
-- [fleetdm/fleet](https://github.com/fleetdm/fleet) - Open device management
+- [fleetdm/fleet](https://github.com/fleetdm/fleet) - AI-native device management for every OS
 - [mhmdiaa/second-order](https://github.com/mhmdiaa/second-order) - Second-order subdomain takeover scanner
 - [hashicorp/consul](https://github.com/hashicorp/consul) - Consul is a distributed, highly available, and data center aware solution to connect and configure applications across dynamic, distributed infrastructure.
 - [plexdrive/plexdrive](https://github.com/plexdrive/plexdrive) - Plexdrive mounts your Google Drive FUSE filesystem (optimized for media playback)
@@ -632,7 +633,7 @@
 ## HLSL 
 
 - [skuza-oss/vodka](https://github.com/skuza-oss/vodka) - VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
-- [san7712/San-AMD-Enhanced](https://github.com/san7712/San-AMD-Enhanced) - Native Windows launcher & one-click installer (Radeon GPU / FSR 4 / AVX2 CPUs) buildcheck-580d60c2a7
+- [san7712/San-AMD-Enhanced](https://github.com/san7712/San-AMD-Enhanced) - Native Windows launcher & one-click installer (Radeon GPU / FSR 4 / AVX2 CPUs)
 - [RetroBat-Official/retrobat-setup](https://github.com/RetroBat-Official/retrobat-setup) - Configure and build the RetroBat Setup
 
 ## HTML 
@@ -822,7 +823,6 @@
 - [besuper/TwitchNoSub](https://github.com/besuper/TwitchNoSub) - An extension to watch sub only VOD on Twitch
 - [leaningtech/webvm](https://github.com/leaningtech/webvm) - Virtual Machine for the Web
 - [PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream) - Connect APIs, remarkably fast.  Free for developers.
-- [webhooksite/webhook.site](https://github.com/webhooksite/webhook.site) - ⚓️ Easily test HTTP webhooks with this handy tool that displays requests instantly.
 - [maddox/magic-cards](https://github.com/maddox/magic-cards) - 🎩 Queue music, play movies, or trigger events with RFID cards.
 - [Kibibit/hass-kibibit-theme](https://github.com/Kibibit/hass-kibibit-theme) - A milky glass theme for Home Assistant
 - [pabloromeo/clusterplex](https://github.com/pabloromeo/clusterplex) - ClusterPlex is an extended version of Plex, which supports distributed Workers across a cluster to handle transcoding requests.
@@ -1178,6 +1178,7 @@
 - [manualdousuario/marreta](https://github.com/manualdousuario/marreta) - Uma ferramenta que quebra barreiras de acesso e elementos que atrapalham a leitura! / Marreta is a tool that removes access barriers and visual distractions!
 - [spotweb/spotweb](https://github.com/spotweb/spotweb) - Decentralized community
 - [projectsend/projectsend](https://github.com/projectsend/projectsend) - Share files with your clients, from your own server. Free, open source (GPLv2), self-hosted — or use ProjectSend Cloud, the official hosted version run by the same team.
+- [webhooksite/webhook.site](https://github.com/webhooksite/webhook.site) - ⚓️ Easily test HTTP webhooks with this handy tool that displays requests instantly.
 - [benjaminjonard/koillection](https://github.com/benjaminjonard/koillection) - Koillection is a self-hosted service allowing users to manage any kind of collections.
 - [AzuraCast/AzuraCast](https://github.com/AzuraCast/AzuraCast) - A self-hosted web radio management suite, including turnkey installer tools for the full radio software stack and a modern, easy-to-use web app to manage your stations.
 - [coollabsio/coolify](https://github.com/coollabsio/coolify) - An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
@@ -1454,6 +1455,8 @@
 
 ## Python 
 
+- [distinctperspective/neos-home-assistant-dashboard-kit](https://github.com/distinctperspective/neos-home-assistant-dashboard-kit) - Build your own native apps for Home Assistant: 100% custom dashboards on iPhone, Android, Mac, Apple TV and Apple Watch, with Claude Code. Not an HA plugin or card pack.
+- [sconejera/LG-TV-Installer](https://github.com/sconejera/LG-TV-Installer) - UNLOCK YOUR LG TV
 - [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
 - [DonPablo1010/melodious-web-gateway](https://github.com/DonPablo1010/melodious-web-gateway) - Docker distribution of the Melodious Web Gateway for Harmony Hub. Multi-client browser remote, automated builds and easy deployment.
 - [nedimat/Austria-Public-Transit-Home-Assistant](https://github.com/nedimat/Austria-Public-Transit-Home-Assistant) - 
@@ -1672,7 +1675,7 @@
 - [BeardedTinker/Home-Assistant_Config](https://github.com/BeardedTinker/Home-Assistant_Config) - BeardedTinker Home Assistant configuration. Feel free to browse, edit, tweak, improve, criticize and suggest.
 - [tasmota/tasmotizer](https://github.com/tasmota/tasmotizer) - ESP... The time has come to... Tasmotize!
 - [sirk123au/ArrTools](https://github.com/sirk123au/ArrTools) - A collection of tools for Radarr, Sonarr & Lidarr
-- [giuseppe99barchetta/SuggestArr](https://github.com/giuseppe99barchetta/SuggestArr) - Effortlessly request recommended movies, TV shows and anime to Jellyseer/Overseer based on your recently watched content on Jellyfin, Plex or Emby—let SuggestArr handle it all automatically, keeping y
+- [giuseppe99barchetta/SuggestArr](https://github.com/giuseppe99barchetta/SuggestArr) - Effortlessly request recommended movies, TV shows and anime to Jellyseer/Overseer based on your recently watched content on Jellyfin, Plex or Emby, let SuggestArr handle it all automatically, keeping 
 - [evilsocket/nerve](https://github.com/evilsocket/nerve) - The Simple Agent Development Kit.
 - [adelatour11/androidtvbackground](https://github.com/adelatour11/androidtvbackground) - This is a simple script to retrieve media background, i developed this to use it with alternative android tv launcher that support wallpapers
 - [riffsphereha/newznabarr](https://github.com/riffsphereha/newznabarr) - Newznab proxy for starr apps
@@ -1958,6 +1961,7 @@
 
 ## Rust 
 
+- [michidk/shottimer](https://github.com/michidk/shottimer) - Vibration-triggered espresso shot timer built in Rust for RP2040 and ESP32-S3, with a circular display and 3D-printable housings.
 - [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust
 - [traidy2222/FasterMP](https://github.com/traidy2222/FasterMP) - FasterMP (previously SixM): multiplayer for larp — servers, resources (Luau), chat, a server list
 - [jpsnover/PSAgent](https://github.com/jpsnover/PSAgent) - 
@@ -2199,6 +2203,7 @@
 
 ## TypeScript 
 
+- [muratozturkdev/homescape](https://github.com/muratozturkdev/homescape) - Your Home Assistant home as a live, interactive 3D dollhouse. Fully local, no cloud. Every 3D object is generated by code written by AI: no GLB or other model files.
 - [tgdrive/teldrive](https://github.com/tgdrive/teldrive) - Teldrive
 - [nichtlegacy/foyer](https://github.com/nichtlegacy/foyer) - Self-hosted onboarding and wiki for the people you share your Plex server with.
 - [KadenThomp36/chronicle-card](https://github.com/KadenThomp36/chronicle-card) - A universal, extensible timeline card for Home Assistant. Display events from any source in a single, interactive timeline.
