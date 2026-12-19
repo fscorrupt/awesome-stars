@@ -1027,7 +1027,7 @@
 ## Others 
 
 - [openinfrared/database](https://github.com/openinfrared/database) - The OpenInfrared Database
-- [fscorrupt/awesome-austria-apis](https://github.com/fscorrupt/awesome-austria-apis) - 
+- [fscorrupt/awesome-austria-apis](https://github.com/fscorrupt/awesome-austria-apis) - A curated list of free APIs and open data sources for Austria (mostly key-free and commercially usable under CC BY 4.0).
 - [qiz-li/lovelace-soft-ui](https://github.com/qiz-li/lovelace-soft-ui) - 💫 Neumorphic theme for Home Assistant Lovelace
 - [DRM-Lab/Widevine-L1](https://github.com/DRM-Lab/Widevine-L1) - Widevine L1 – Extracting Keybox from eMMC Dump (MSTAR Devices)
 - [DRM-Lab/KEYS](https://github.com/DRM-Lab/KEYS) - 
