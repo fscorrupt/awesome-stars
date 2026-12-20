@@ -260,6 +260,7 @@
 
 ## C++ 
 
+- [komcdo/strand-firmware](https://github.com/komcdo/strand-firmware) - Controller firmware for the Strand LED app: WLED plus the strand_engine usermod
 - [mrdgmedia/harmony-ng-spotify](https://github.com/mrdgmedia/harmony-ng-spotify) - Independent Spotify controls and now-playing artwork for HarmonyNG Hub and Harmony Touch
 - [zortos293/Lichii](https://github.com/zortos293/Lichii) - VERY experimental Nintendo Switch 2 emulator
 - [thcolin/gamepad-media-center-aggregator](https://github.com/thcolin/gamepad-media-center-aggregator) - 🎮 📺 GMCA - A Gamepad (Switch 1/2, PS Vita, Linux, PS4) Media Center Aggregator (Plex, Jellyfin, Emby or Stremio)
@@ -726,8 +727,8 @@
 
 ## JavaScript 
 
+- [M1ck0/halcyon](https://github.com/M1ck0/halcyon) - Themes, cards, device panels and a pop-up for Home Assistant, with a matching look for its own pages
 - [marselnenaj/tiny-maps](https://github.com/marselnenaj/tiny-maps) - The real world as an open-world game map: real places, live departures and routes for Vienna, Austria and the globe.
-- [pixxelhoff/PixxelSpool](https://github.com/pixxelhoff/PixxelSpool) - Self-hosted companion for Bambu Lab printers: filament storage with NFC, AMS sync, print archive with 3D preview and printer control. No cloud. Runs on Home Assistant, Raspberry Pi, Docker, Mac and Wi
 - [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) - Game-Anything: Play Games. Learn Anything
 - [johnkily/ha-blueprints](https://github.com/johnkily/ha-blueprints) - One-click Home Assistant blueprints and dashboard cards: doorbell, waste collection, wake-up light, presence simulation, Zigbee watchdog, robot vacuum and more. Tested on a fresh install. Guides in En
 - [ruudmens/home-assistant-dashboard](https://github.com/ruudmens/home-assistant-dashboard) - Modern Home Assistant dashboard for Shelly WallDisplay
@@ -777,7 +778,6 @@
 - [thomasloven/lovelace-card-tools](https://github.com/thomasloven/lovelace-card-tools) - 🔹A collection of tools for other lovelace plugins to use
 - [Drewpeifer/medialytics](https://github.com/Drewpeifer/medialytics) - A free tool that shows information about Plex Media Server content
 - [public-transport/db-vendo-client](https://github.com/public-transport/db-vendo-client) - JavaScript client for Deutsche Bahn public transport APIs.
-- [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) - Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google An
 - [derekantrican/subarr](https://github.com/derekantrican/subarr) - "Sonarr for YouTube" - a tool to periodically check various YouTube playlists and take actions when new videos are posted
 - [n00bcodr/Jellyfin-Enhanced](https://github.com/n00bcodr/Jellyfin-Enhanced) - A comprehensive enhancement layer for the Jellyfin web UI with keyboard shortcuts, subtitle styling, TMDB and User reviews, Seerr integration with auto-request, a media calendar and download monitor v
 - [AmoebeLabs/swiss-army-knife-card](https://github.com/AmoebeLabs/swiss-army-knife-card) - The versatile custom Swiss Army Knife card for Home Assistant allows you to create your unique visualization using several graphical tools, styling options and animations.
@@ -950,6 +950,7 @@
 - [sureshfizzy/JellyCine](https://github.com/sureshfizzy/JellyCine) - A Jellyfin + Emby Client App with modern UI
 - [dom-53/Inkita](https://github.com/dom-53/Inkita) - Inkita is a lightweight Android reader for Kavita: fast browsing, offline downloads, and reliable progress sync. It caches metadata, pages, and thumbnails so you can read on the go and resume exactly 
 - [CrossPaste/crosspaste-desktop](https://github.com/CrossPaste/crosspaste-desktop) - Cross-device clipboard sync for macOS, Windows & Linux — end-to-end encrypted, LAN-only, no cloud. OCR, CLI and MCP server built in.
+- [AyaanZaveri/navigator](https://github.com/AyaanZaveri/navigator) - A fairly polished media player with an assistant built in.
 - [MakD/AFinity](https://github.com/MakD/AFinity) - A modern, native Android Jellyfin client built with Kotlin, Jetpack Compose, Material 3, and LibMPV.
 - [OuterTune/OuterTune](https://github.com/OuterTune/OuterTune) - A Material 3 Music Player for Android with local file & YouTube Music support. Forked from InnerTune
 - [flex36ty/elefin](https://github.com/flex36ty/elefin) - Elefin Jellyfin client for Android TV
@@ -1458,6 +1459,7 @@
 - [distinctperspective/neos-home-assistant-dashboard-kit](https://github.com/distinctperspective/neos-home-assistant-dashboard-kit) - Build your own native apps for Home Assistant: 100% custom dashboards on iPhone, Android, Mac, Apple TV and Apple Watch, with Claude Code. Not an HA plugin or card pack.
 - [sconejera/LG-TV-Installer](https://github.com/sconejera/LG-TV-Installer) - UNLOCK YOUR LG TV
 - [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+- [pixxelhoff/PixxelSpool](https://github.com/pixxelhoff/PixxelSpool) - Self-hosted companion for Bambu Lab printers: filament storage with NFC, AMS sync, print archive with 3D preview and printer control. No cloud. Runs on Home Assistant, Raspberry Pi, Docker, Mac and Wi
 - [DonPablo1010/melodious-web-gateway](https://github.com/DonPablo1010/melodious-web-gateway) - Docker distribution of the Melodious Web Gateway for Harmony Hub. Multi-client browser remote, automated builds and easy deployment.
 - [nedimat/Austria-Public-Transit-Home-Assistant](https://github.com/nedimat/Austria-Public-Transit-Home-Assistant) - 
 - [jasperan/whatsapp-osint](https://github.com/jasperan/whatsapp-osint) - WhatsApp spy - logs online/offline events from ANYONE in the world
@@ -1584,6 +1586,7 @@
 - [iongpt/boxarr](https://github.com/iongpt/boxarr) - Boxarr is an automated box office tracking application that integrates with Radarr to monitor, add, and manage the latest theatrical releases. It provides a beautiful dashboard showing the current box
 - [yungsnuzzy/conjurr](https://github.com/yungsnuzzy/conjurr) - Conjurr is an AI recommendation tool that uses Tautulli watch data to recommend what users should watch next.
 - [jma1ice/newsletterr](https://github.com/jma1ice/newsletterr) - newsletterr is an email tool for server admins. Reach your users with Tautulli information and recommendations from conjurr
+- [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) - Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google An
 - [Kometa-Team/Defaults-Image-Creation](https://github.com/Kometa-Team/Defaults-Image-Creation) - Tools and scripts to create posters and artwork for default collections and overlays
 - [Dispatcharr/Dispatcharr](https://github.com/Dispatcharr/Dispatcharr) - Your Ultimate IPTV & Stream Management Companion
 - [waydroid/waydroid](https://github.com/waydroid/waydroid) - Waydroid uses a container-based approach to boot a full Android system on a regular GNU/Linux system like Ubuntu.
@@ -2175,6 +2178,7 @@
 
 ## Swift 
 
+- [bahattinkoc/ipaverse](https://github.com/bahattinkoc/ipaverse) - Download, re-sign, and sideload iOS, iPadOS, macOS, tvOS & visionOS apps without Xcode or Terminal — plus an authorized security-testing toolkit (ATS bypass, Frida injection, static scan, FairPlay dum
 - [l984-451/Rivulet](https://github.com/l984-451/Rivulet) - A native Apple TV app for Plex, Jellyfin, and Live TV
 - [LiveFin/LiveFin](https://github.com/LiveFin/LiveFin) - A Live TV client for Jellyfin
 - [Arthur-Ficial/apfel](https://github.com/Arthur-Ficial/apfel) - The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat — all on-device via Apple Intelligence. No API keys, no cloud, no downloads.
@@ -2268,7 +2272,6 @@
 - [shamubernetes/siren](https://github.com/shamubernetes/siren) - A simple, clean AlertManager dashboard
 - [itskovacs/trip](https://github.com/itskovacs/trip) - 🗺️ Minimalist POI Map Tracker and Trip Planner. Self-hosted.
 - [yuzicapp/yuzic](https://github.com/yuzicapp/yuzic) - A cross-platform, free and open source music player for Navidrome & Jellyfin
-- [AyaanZaveri/navigator](https://github.com/AyaanZaveri/navigator) - A fairly polished media player with an assistant built in.
 - [akhilmulpurii/aperture](https://github.com/akhilmulpurii/aperture) - A Modern Jellyfin Client built w/ Next.js
 - [PelagicaApp/pelagica](https://github.com/PelagicaApp/pelagica) - A modern web, desktop and TV client for Jellyfin
 - [jeffvli/feishin](https://github.com/jeffvli/feishin) - A modern self-hosted music player.
