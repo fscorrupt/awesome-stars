@@ -264,10 +264,10 @@
 
 - [komcdo/strand-firmware](https://github.com/komcdo/strand-firmware) - Controller firmware for the Strand LED app: WLED plus the strand_engine usermod
 - [mrdgmedia/harmony-ng-spotify](https://github.com/mrdgmedia/harmony-ng-spotify) - Independent Spotify controls and now-playing artwork for HarmonyNG Hub and Harmony Touch
-- [zortos293/Lichii](https://github.com/zortos293/Lichii) - VERY experimental Nintendo Switch 2 emulator
+- [zortos293/Lichii](https://github.com/zortos293/Lichii) - VERY experimental Nintendo Switch 1/2 emulator
 - [thcolin/gamepad-media-center-aggregator](https://github.com/thcolin/gamepad-media-center-aggregator) - 🎮 📺 GMCA - A Gamepad (Switch 1/2, PS Vita, Linux, PS4) Media Center Aggregator (Plex, Jellyfin, Emby or Stremio)
 - [jaymzh/concordance](https://github.com/jaymzh/concordance) - Program Harmony remote controls from Linux, Windows, or Mac!
-- [isledecomp/racers](https://github.com/isledecomp/racers) - A decompilation of LEGO Racers (1999)
+- [isledecomp/racers](https://github.com/isledecomp/racers) - A complete decompilation of LEGO Racers (1999)
 - [FULU-Foundation/OrcaSlicer-bambulab](https://github.com/FULU-Foundation/OrcaSlicer-bambulab) - 
 - [dalathegreat/Battery-Emulator](https://github.com/dalathegreat/Battery-Emulator) - This revolutionary software enables EV battery packs to be easily reused for stationary storage in combination with solar inverters
 - [Adam-Simon1/Automatic-Card-Dealer](https://github.com/Adam-Simon1/Automatic-Card-Dealer) - DIY Automatic Card Dealer
@@ -354,7 +354,7 @@
 ## Dart 
 
 - [ZhFahim/anchor](https://github.com/ZhFahim/anchor) - Open-source, offline-first note-taking for Android, iOS and web. Self-hosted, private and synced across your devices.
-- [pounat/absorb](https://github.com/pounat/absorb) - A cross platform Audiobookshelf client for Android and iOS
+- [pounat/absorb](https://github.com/pounat/absorb) - A cross platform Audiobookshelf & BookOrbit client for Android and iOS
 - [jxlarrea/kiosk-satellite](https://github.com/jxlarrea/kiosk-satellite) - Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the ground up.
 - [itsarjunsinh/elder_launcher](https://github.com/itsarjunsinh/elder_launcher) - A Launcher focused on simplicity and legibility. [10/2026: The project is active. A native Android version will be out soon.]
 - [matthw-labs/cupola](https://github.com/matthw-labs/cupola) - One app for your self-hosted media stack: Seerr, Radarr, Sonarr, qBittorrent, Jellyfin, Plex, TrueNAS and more. iPhone, Android and Mac. No account, no cloud. Formerly Seekarr.
@@ -727,6 +727,7 @@
 
 ## JavaScript 
 
+- [drag0n141/subscription_planer](https://github.com/drag0n141/subscription_planer) - 
 - [M1ck0/halcyon](https://github.com/M1ck0/halcyon) - Themes, cards, device panels and a pop-up for Home Assistant, with a matching look for its own pages
 - [marselnenaj/tiny-maps](https://github.com/marselnenaj/tiny-maps) - The real world as an open-world game map: real places, live departures and routes for Vienna, Austria and the globe.
 - [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) - Game-Anything: Play Games. Learn Anything
@@ -736,7 +737,7 @@
 - [biolend83/tubehaus](https://github.com/biolend83/tubehaus) - A private YouTube client. Try it now at tube.haus, or self-host it (one docker compose); native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated 
 - [alpacalabs-de/hauspanel](https://github.com/alpacalabs-de/hauspanel) - A Home Assistant dashboard that lays itself out from your rooms – for wall tablets, phones and a camera screen.
 - [fscorrupt/wichtlag](https://github.com/fscorrupt/wichtlag) - Selbstgehostete Wichtel-App ohne E-Mail-Zwang. Rein linkbasiert, mit Admin-Geheimnis, Ausschlussregeln, Wunschzetteln und automatischem Löschen nach 14 Tagen.
-- [gittrahan/support-fins](https://github.com/gittrahan/support-fins) - 
+- [gittrahan/support-fins](https://github.com/gittrahan/support-fins) - Free browser tool that adds snap-off support fins to STL and 3MF models before 3D printing
 - [leukipp/touchkio](https://github.com/leukipp/touchkio) - Home Assistant Touch Panel Kiosk application for a Linux device (e.g. Raspberry Pi) with Touch Display.
 - [ranaldsgift/KefinTweaks](https://github.com/ranaldsgift/KefinTweaks) - An essential collection of Jellyfin Tweaks that you always knew you needed
 - [MyLuxy/overdrive](https://github.com/MyLuxy/overdrive) - Overdrive, a PS5 homebrew game store with 3,000+ games.
@@ -764,7 +765,7 @@
 - [microsoft/agent-academy](https://github.com/microsoft/agent-academy) - Curated lessons on getting started building agents with Copilot Studio
 - [Sir-Scuzza/gluetun-webui](https://github.com/Sir-Scuzza/gluetun-webui) - 
 - [Kamoba/jellyfin-plugin-thedwarfshammer](https://github.com/Kamoba/jellyfin-plugin-thedwarfshammer) - 
-- [nicocapalbo/dmbdb](https://github.com/nicocapalbo/dmbdb) - 
+- [I-am-PUID-0/dmbdb](https://github.com/I-am-PUID-0/dmbdb) - 
 - [shanselman/cert-inspector](https://github.com/shanselman/cert-inspector) - 🔒 Web tool to inspect SSL certificates and DNS for all domains in a webpage's request tree. Captures full network footprint via headless browser.
 - [hotheadhacker/no-as-a-service](https://github.com/hotheadhacker/no-as-a-service) - No-as-a-Service (NaaS) is a simple API that returns a random rejection reason. Use it when you need a realistic excuse, a fun “no,” or want to simulate being turned down in style.
 - [gorhill/uBlock](https://github.com/gorhill/uBlock) - uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.
@@ -873,7 +874,7 @@
 - [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral) - A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet.
 - [AlexSciFier/neonlink](https://github.com/AlexSciFier/neonlink) - Simple self-hosted bookmark service.
 - [theMK2k/Media-Hoarder](https://github.com/theMK2k/Media-Hoarder) - Media Hoarder - THE media frontend for data hoarders and movie lovers
-- [advplyr/audiobookshelf](https://github.com/advplyr/audiobookshelf) - Self-hosted audiobook and podcast server
+- [audiobookshelf/audiobookshelf](https://github.com/audiobookshelf/audiobookshelf) - Self-hosted audiobook and podcast server
 - [postlight/parser](https://github.com/postlight/parser) - 📜 Extract meaningful content from the chaos of a web page
 - [techgaun/active-forks](https://github.com/techgaun/active-forks) - Find active github forks of a repo https://git.io/vSnrC
 - [lukevink/hass-config-lajv](https://github.com/lukevink/hass-config-lajv) - Home Assistant Configuration
@@ -1967,6 +1968,7 @@
 
 ## Rust 
 
+- [HuhDept/WinRust](https://github.com/HuhDept/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.
 - [michidk/shottimer](https://github.com/michidk/shottimer) - Vibration-triggered espresso shot timer built in Rust for RP2040 and ESP32-S3, with a circular display and 3D-printable housings.
 - [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust
 - [jpsnover/PSAgent](https://github.com/jpsnover/PSAgent) - 
@@ -1986,7 +1988,7 @@
 - [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) - A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.
 - [scryer-media/weaver](https://github.com/scryer-media/weaver) - High speed usenet downloader & archive extractor
 - [scryer-media/scryer](https://github.com/scryer-media/scryer) - Media manager
-- [getmydia/mydia](https://github.com/getmydia/mydia) - Your personal media companion, built with Phoenix LiveView
+- [getmydia/mydia](https://github.com/getmydia/mydia) - Your personal media companion, built in Rust
 - [Start9Labs/start-technologies](https://github.com/Start9Labs/start-technologies) - Monorepo for StartOS, StartWRT, StartTunnel, start-sdk, start-docs, start-cli, start-registry, patch-db, and various shared libraries
 - [adamgell/cmtraceopen](https://github.com/adamgell/cmtraceopen) - Free, open-source CMTrace replacement for Windows log files: ConfigMgr/SCCM, Intune IME, and Autopilot ESP diagnostics, DSRegCmd triage, .evtx viewing, real-time tailing, and Windows error-code lookup
 - [scanopy/scanopy](https://github.com/scanopy/scanopy) - Network diagrams that update themselves
@@ -2091,7 +2093,7 @@
 - [TheRealDevKat/farm-check](https://github.com/TheRealDevKat/farm-check) - 
 - [Georift/install-jellyfin-tizen](https://github.com/Georift/install-jellyfin-tizen) - Install Jellyfin on your Samsung TV
 - [jlesage/docker-handbrake](https://github.com/jlesage/docker-handbrake) - Docker container for HandBrake
-- [baker-scripts/StarrScripts](https://github.com/baker-scripts/StarrScripts) - Bash scripts for Starr apps (Radarr, Sonarr, Lidarr, Readarr) — custom formats, naming, and automation
+- [baker-scripts/StarrScripts](https://github.com/baker-scripts/StarrScripts) - Bash and Python scripts for Radarr, Sonarr, qBittorrent, and related tools: cross-seed, updaters, duplicate finders, and ZFS cleanup
 - [throwaway96/faultmanager-autoroot](https://github.com/throwaway96/faultmanager-autoroot) - Exploit to root webOS 4.0+ TVs and set up Homebrew Channel
 - [uroni/urbackup-server-docker](https://github.com/uroni/urbackup-server-docker) - A multiarch docker image for a UrBackup server
 - [dockur/macos](https://github.com/dockur/macos) - macOS inside a Docker container.
