@@ -396,7 +396,6 @@
 - [jefflessard/plex-vaapi-amdgpu-mod](https://github.com/jefflessard/plex-vaapi-amdgpu-mod) - linuxserver.io mod to enable hardware acceleration using vaapi amdgpu on linuxserver/plex
 - [wanjohiryan/Arc3dia](https://github.com/wanjohiryan/Arc3dia) - Self-Hosted Stadia: Play with your friends online from any device and at any time
 - [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) - ✅ The Node.js best practices list (July 2026)
-- [anonaddy/docker](https://github.com/anonaddy/docker) - AnonAddy Docker image
 - [linuxserver-archive/docker-scrutiny](https://github.com/linuxserver-archive/docker-scrutiny) - 
 - [mikeroyal/Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) - Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automati
 - [PowerShell/PowerShell-Docker](https://github.com/PowerShell/PowerShell-Docker) - Repository for building PowerShell Docker images
@@ -419,6 +418,7 @@
 
 ## Go 
 
+- [adeebahmad01/cliproxy-antigravity](https://github.com/adeebahmad01/cliproxy-antigravity) - CLIProxyAPI dynamic provider that runs Google's official Antigravity CLI (agy) as an OpenAI-compatible Chat Completions provider — no token extraction, auth stays with the official CLI.
 - [vavallee/bindery](https://github.com/vavallee/bindery) - Self-hosted ebook and audiobook manager: follows authors, searches Usenet and torrent indexers, imports to Calibre and Audiobookshelf. A Readarr alternative.
 - [Aryan-mor/kino](https://github.com/Aryan-mor/kino) - Standalone single-binary Go media server and desktop app with Telegram storage and a Jellyfin-compatible API (formerly jellyfin-telegram)
 - [bboe/overdub](https://github.com/bboe/overdub) - Present an unlocked Echo Dot (2nd Generation), Echo (2nd Generation) or Echo Dot (3rd Generation) to Home Assistant as an ESPHome device, and to Music Assistant as a Sendspin player, while stock Alexa
@@ -727,6 +727,7 @@
 
 ## JavaScript 
 
+- [Lasikiewicz/plekt](https://github.com/Lasikiewicz/plekt) - Plekt: self-hosted watch history and playstate sync across Plex, Jellyfin, Emby and Trakt, keeping watched status and resume progress in step across all your servers.
 - [zupancicmarko/JellyHA](https://github.com/zupancicmarko/JellyHA) - Jellyfin Custom Integration for Home Assistant
 - [mimikm/Home-Calendar-Card](https://github.com/mimikm/Home-Calendar-Card) - Home calendar card for HA
 - [bluenazgul/unifi-device-card](https://github.com/bluenazgul/unifi-device-card) - HA Dashboard Card for Unifi Devices (Gateways / Switches / APs)
@@ -808,7 +809,6 @@
 - [pinokiocomputer/pinokio](https://github.com/pinokiocomputer/pinokio) - AI Browser
 - [EmulatorJS/EmulatorJS](https://github.com/EmulatorJS/EmulatorJS) - A web-based frontend for RetroArch
 - [LekoArts/annum](https://github.com/LekoArts/annum) - Visualize Your SIMKL History
-- [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) - Access your ebook library from anywhere on any device, be it phone, ereader, PC, it does it all. Fully automate and simplify your eBook set up!
 - [Hypfer/Valetudo](https://github.com/Hypfer/Valetudo) - Cloud replacement for vacuum robots enabling local-only operation
 - [TheBinaryNinja/tvapp2](https://github.com/TheBinaryNinja/tvapp2) - Automatic M3U playlist and XML guide updater for IPTV clients.
 - [Vansmak/mediarr-card](https://github.com/Vansmak/mediarr-card) - custom home assistant card
@@ -1537,7 +1537,7 @@
 - [fscorrupt/AniMetaFill](https://github.com/fscorrupt/AniMetaFill) - Generates YAML configuration files for Kometa to automatically add filler and canon overlays to your Plex Anime library.
 - [jessielw/Reclaimerr](https://github.com/jessielw/Reclaimerr) - Automatically reclaim space in your media library using customizable rules. Integrates with Jellyfin, Plex, and Emby (any or all of them) to analyze and manage your content. Functions similarly to See
 - [docling-project/docling](https://github.com/docling-project/docling) - Get your documents ready for gen AI
-- [stevezau/media_preview_generator](https://github.com/stevezau/media_preview_generator) - GPU previews and Skip Intro and Credits for Plex, Emby and Jellyfin, plus volume levelling and subtitle sync for Plex. Self-hosted Docker.
+- [stevezau/media_preview_generator](https://github.com/stevezau/media_preview_generator) - Takes the slow jobs off Plex, Emby and Jellyfin and runs them on spare GPUs and CPUs: preview thumbnails, Skip Intro and Skip Credits, loudness and voice activity.
 - [sdblepas/CinePlete](https://github.com/sdblepas/CinePlete) - plex-audit
 - [analytix-energy-solutions/ticker](https://github.com/analytix-energy-solutions/ticker) - Smart notification management for Home Assistant. Centralized routing, user subscriptions, smart delivery.
 - [theOehrly/Fast-F1](https://github.com/theOehrly/Fast-F1) - FastF1 is a python package for accessing and analyzing Formula 1 results, schedules, timing data and telemetry
@@ -1643,6 +1643,7 @@
 - [RealOrangeOne/docker-db-auto-backup](https://github.com/RealOrangeOne/docker-db-auto-backup) - A script to automatically back up all databases running under docker on a host
 - [mikenobbs/Asset-Assistant](https://github.com/mikenobbs/Asset-Assistant) - A simple python script designed to categorise, move and rename artwork for your personal media server.
 - [nichtlegacy/MediaWatch](https://github.com/nichtlegacy/MediaWatch) - Self-hosted Discord bot with one live dashboard for Plex or Jellyfin: active streams, library totals, server state, SABnzbd downloads and Uptime Kuma history.
+- [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) - Access your ebook library from anywhere on any device, be it phone, ereader, PC, it does it all. Fully automate and simplify your eBook set up!
 - [S1N4X/SmithForge](https://github.com/S1N4X/SmithForge) - A tool for combining two 3MF models by overlaying a Hueforge model onto a base model with automatic scaling, positioning, and proper model intersection.
 - [browser-use/web-ui](https://github.com/browser-use/web-ui) - 🖥️ Run AI Agent in your browser.
 - [browser-use/browser-use](https://github.com/browser-use/browser-use) - Stealth browser infrastructure for AI agents.
@@ -2025,7 +2026,7 @@
 - [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) - AIHawk: AI job application bot. Finds jobs that match your resume and fills in the applications. You read each one and press send.
 - [chrivers/bifrost](https://github.com/chrivers/bifrost) - Hue Bridge Emulator
 - [getzola/zola](https://github.com/getzola/zola) - A fast static site generator in a single binary with everything built-in. https://www.getzola.org
-- [babysor/UniversalThroat](https://github.com/babysor/UniversalThroat) - 🚀 Mock a throat to speak, in real-time
+- [babysor/UniversalThroat](https://github.com/babysor/UniversalThroat) - A voice you can play — real-time 3D physical vocal tract in Rust & WASM.
 - [neondatabase/neon](https://github.com/neondatabase/neon) - Neon: Serverless Postgres. We separated storage and compute to offer autoscaling, code-like database branching, and scale to zero.
 - [mackenly/kavita-import-tool](https://github.com/mackenly/kavita-import-tool) - Drag and drop to put eBook files for Kavita in the correct folder structure
 - [vosen/ZLUDA](https://github.com/vosen/ZLUDA) - CUDA on non-NVIDIA GPUs
@@ -2138,6 +2139,7 @@
 - [mag37/dockcheck](https://github.com/mag37/dockcheck) - CLI tool to automate docker image updates. Interactive or unattended with notifications, image backups, autoprune, no pre-pulling and more.
 - [holman/dotfiles](https://github.com/holman/dotfiles) - @holman does dotfiles
 - [ajfriesen/PokyPow](https://github.com/ajfriesen/PokyPow) - PokyPow: turn on/off and monitor your PC or Server with Home Assistant. Build with ESPHome.
+- [anonaddy/docker](https://github.com/anonaddy/docker) - AnonAddy Docker image
 - [RandomNinjaAtk/docker-radarr-extended](https://github.com/RandomNinjaAtk/docker-radarr-extended) - Radarr (develop) with bash scripts to automate and extend functionality.
 - [artginzburg/sudo-touchid](https://github.com/artginzburg/sudo-touchid) -  Permanent TouchID support 👆 for `sudo`.
 - [hintjen/selfhosted-gateway](https://github.com/hintjen/selfhosted-gateway) - Self-hosted Docker native tunneling to localhost. Expose local docker containers to the public Internet via a simple docker compose interface.
